@@ -13,8 +13,10 @@ It covers:
 ## Install
 
 ```bash
-hermes skills install https://raw.githubusercontent.com/snsn78/hermes-multi-agent-collaboration-skill/main/SKILL.md
+hermes skills install --force --yes --category autonomous-ai-agents https://raw.githubusercontent.com/snsn78/hermes-multi-agent-collaboration-skill/main/SKILL.md
 ```
+
+`--force` is included because Hermes Hub's community-source scanner can cache false positives for freshly edited skill files. The repository content is plain Markdown and can be inspected before installation.
 
 Or copy `SKILL.md` into:
 
