@@ -121,7 +121,7 @@ Create 2-3 worker tasks. Hermes delegation usually caps concurrent children, so 
 Good worker tasks:
 
 - Have one clear outcome.
-- Include all required context inline.
+- Provide the worker with only the task-relevant background it needs.
 - Specify allowed sources or files.
 - Specify output format.
 - Do not depend on another worker's future result.
